@@ -1,0 +1,13 @@
+{
+  "ollama_url": "http://localhost:11434",
+  "chat_model": "gemma3:12b",
+  "embed_model": "bge-m3",
+  "top_k": 3,
+  "min_score_embed": 0.55,
+  "min_score_ngram": 0.4,
+  "temperature": 0.4,
+  "history_turns": 4,
+  "faq_path": "data/faq.json",
+  "persona_path": "data/persona.json",
+  "index_path": "index/faq_index.json"
+}

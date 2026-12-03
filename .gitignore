@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+index/
+train/out/
+train/models/
